@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Байланыс | Бекеева Жуманур</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Бекеева Жуманур</a>
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Басты бет</a></li>
+                    <li><a href="about.html" class="nav-link">Мен туралы</a></li>
+                    <li><a href="skills.html" class="nav-link">Дағдылар</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Портфолио</a></li>
+                    <li><a href="contact.html" class="nav-link active">Байланыс</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Тақырыпты ауыстыру" title="Ашық/Қараңғы режим">🌙</button>
+                <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Мәзір">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container page-section fade-in">
+        <h1 class="page-title">Байланыс</h1>
+        <p class="section-subtitle">Ынтымақтастық, оқу жобалары және ұсыныстар бойынша хабарласыңыз</p>
+
+        <div class="grid-2">
+            <div class="card">
+                <h3>Байланыс деректерім</h3>
+                <ul class="info-list">
+                    <li>🎓 <strong>Университет:</strong> Нархоз Университеті (Алматы қ.)</li>
+                    <li>🏨 <strong>Мамандық:</strong> Мейрамхана ісі және мейманхана бизнесі</li>
+                    <li>📧 <strong>Email:</strong> <a href="mailto:zhumanur.bekeyeva@narxoz.kz">zhumanur.bekeyeva@narxoz.kz</a></li>
+                    <li>💻 <strong>GitHub:</strong> <a href="https://github.com/" target="_blank" rel="noopener">github.com/zhumanur</a></li>
+                    <li>📱 <strong>Telegram:</strong> <a href="https://t.me/" target="_blank" rel="noopener">@zhumanur</a></li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Хабарлама жіберу</h3>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Аты-жөніңіз</label>
+                        <input type="text" id="name" required placeholder="Аты-жөніңізді жазыңыз">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Электрондық поштаңыз</label>
+                        <input type="email" id="email" required placeholder="example@mail.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Хабарлама</label>
+                        <textarea id="message" rows="4" required placeholder="Сұрағыңызды немесе ұсынысыңызды жазыңыз..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Жіберу</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Бекеева Жуманур. Барлық құқықтар қорғалған.</p>
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+                <a href="mailto:zhumanur.bekeyeva@narxoz.kz">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
